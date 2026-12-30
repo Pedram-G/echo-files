@@ -1,6 +1,12 @@
 {
- "files": [],
- "generated_at": 1798625626,
+ "files": [
+  {
+   "category": "photos",
+   "date": 1798636430,
+   "size": 228554
+  }
+ ],
+ "generated_at": 1798636459,
  "music": [
   {
    "channel": "Mystery of Love",
@@ -12,10 +18,11 @@
  ],
  "stats": {
   "by_category": {
-   "music": 1
+   "music": 1,
+   "photos": 1
   },
-  "last_activity": 1798622191,
-  "total_files": 1,
-  "total_size": 9030702
+  "last_activity": 1798636430,
+  "total_files": 2,
+  "total_size": 9259256
  }
 }
