@@ -6,7 +6,7 @@
    "size": 228554
   }
  ],
- "generated_at": 1798636583,
+ "generated_at": 1798636595,
  "music": [
   {
    "channel": "Mystery of Love",
@@ -70,15 +70,22 @@
    "performer": "Maromaro",
    "size": 5042840,
    "title": "Sonne"
+  },
+  {
+   "channel": "Mystery of Love",
+   "date": 1798636430,
+   "performer": "Maromaro",
+   "size": 10106645,
+   "title": "Glass"
   }
  ],
  "stats": {
   "by_category": {
-   "music": 9,
+   "music": 10,
    "photos": 1
   },
   "last_activity": 1798636430,
-  "total_files": 10,
-  "total_size": 59447243
+  "total_files": 11,
+  "total_size": 69553888
  }
 }
