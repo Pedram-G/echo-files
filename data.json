@@ -6,7 +6,7 @@
    "size": 228554
   }
  ],
- "generated_at": 1798636657,
+ "generated_at": 1798636661,
  "music": [
   {
    "channel": "Mystery of Love",
@@ -91,15 +91,22 @@
    "performer": "Maromaro",
    "size": 7697808,
    "title": "What Is Love"
+  },
+  {
+   "channel": "Mystery of Love",
+   "date": 1798636430,
+   "performer": "Maromaro",
+   "size": 7841294,
+   "title": "Higher"
   }
  ],
  "stats": {
   "by_category": {
-   "music": 12,
+   "music": 13,
    "photos": 1
   },
   "last_activity": 1798636430,
-  "total_files": 13,
-  "total_size": 86919047
+  "total_files": 14,
+  "total_size": 94760341
  }
 }
