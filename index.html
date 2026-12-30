@@ -220,6 +220,9 @@
     $('nowTime').textContent = fmt(pos) + ' / ' + fmt(DURATION);
   }
   $('playBtn').onclick = () => {
+    // Audio itself is delivered by the bot (the public page hosts no tracks):
+    if (tg) tg.openTelegramLink('https://t.me/echo_files_bot?start=play');
+    else location.href = 'https://t.me/echo_files_bot?start=play';
     playing = !playing;
     $('playBtn').textContent = playing ? '⏸' : '▶';
     wave.classList.toggle('playing', playing);
