@@ -6,7 +6,7 @@
    "size": 228554
   }
  ],
- "generated_at": 1798636557,
+ "generated_at": 1798636536,
  "music": [
   {
    "channel": "Mystery of Love",
@@ -42,29 +42,15 @@
    "performer": "Maromaro",
    "size": 4370428,
    "title": "Moonlighting (Battle_1) (Remix)"
-  },
-  {
-   "channel": "Mystery of Love",
-   "date": 1798636430,
-   "performer": "Maromaro",
-   "size": 5042840,
-   "title": "Sonne"
-  },
-  {
-   "channel": "Mystery of Love",
-   "date": 1798636430,
-   "performer": "Maromaro",
-   "size": 9667351,
-   "title": "Closer"
   }
  ],
  "stats": {
   "by_category": {
-   "music": 7,
+   "music": 5,
    "photos": 1
   },
   "last_activity": 1798636430,
-  "total_files": 8,
-  "total_size": 46563109
+  "total_files": 6,
+  "total_size": 31852918
  }
 }
