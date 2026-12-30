@@ -6,7 +6,7 @@ dashboard for files and music sent to a personal assistant through Telegram.
 ## Design
 
 Cream and ink with a single orange accent, oversized typography, a vinyl
-motif and an audio waveform. Persian, right-to-left, built for Telegram's
+motif and an audio waveform. English, left-to-right, built for Telegram's
 Web App container with a graceful fallback in a plain browser.
 
 ## v2 features

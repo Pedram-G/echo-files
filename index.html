@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -45,13 +45,13 @@
   .search:focus{border-color:var(--accent)}
   .now{margin-top:20px;background:var(--card);color:var(--card-ink);border-radius:24px;
     padding:20px;position:relative;overflow:hidden}
-  .now::after{content:"";position:absolute;left:-34px;bottom:-52px;width:160px;height:160px;border-radius:50%;
+  .now::after{content:"";position:absolute;right:-34px;bottom:-52px;width:160px;height:160px;border-radius:50%;
     background:radial-gradient(circle,var(--accent) 0 18%,transparent 19%),
     repeating-radial-gradient(circle,rgba(128,128,140,.35) 0 2px,transparent 2px 6px)}
   .now .lbl{font-size:11px;letter-spacing:2px;color:var(--accent-soft);position:relative;z-index:1}
   [data-theme="dark"] .now .lbl{color:var(--accent)}
-  .now .title{direction:ltr;text-align:right;font-size:27px;font-weight:900;margin-top:8px;position:relative;z-index:1}
-  .now .artist{direction:ltr;text-align:right;font-size:13px;opacity:.7;position:relative;z-index:1}
+  .now .title{text-align:left;font-size:27px;font-weight:900;margin-top:8px;position:relative;z-index:1}
+  .now .artist{text-align:left;font-size:13px;opacity:.7;position:relative;z-index:1}
   .wave{direction:ltr;display:flex;gap:3px;align-items:center;height:28px;margin-top:16px;position:relative;z-index:1}
   .wave span{width:3px;border-radius:2px;background:rgba(140,140,150,.55);transition:background .15s}
   .wave span.played{background:var(--accent)}
@@ -105,93 +105,93 @@
   <div class="head rise d1">
     <div>
       <div class="kicker">ECHO · FILES</div>
-      <h1 id="greet">سلام،<br>خوش اومدی.</h1>
+      <h1 id="greet">Hello,<br>welcome.</h1>
     </div>
     <div class="head-actions">
       <div class="vinyl" id="vinyl"><i></i></div>
-      <button class="theme-btn" id="themeBtn">🌙 تیره</button>
+      <button class="theme-btn" id="themeBtn">🌙 Dark</button>
     </div>
   </div>
 
-  <!-- خانه -->
+  <!-- Home -->
   <section class="tab active" id="tab-home">
     <div class="now rise d2">
-      <div class="lbl">آخرین آهنگ رسیده</div>
+      <div class="lbl">LATEST TRACK</div>
       <div class="title" id="nowTitle">Your latest track</div>
       <div class="artist" id="nowArtist">Artist — Channel</div>
       <div class="wave" id="wave"></div>
       <div class="meta">
         <span id="nowSize">—</span>
         <span dir="ltr" id="nowTime">0:00 / 3:42</span>
-        <button class="play" id="playBtn" aria-label="پخش">▶</button>
+        <button class="play" id="playBtn" aria-label="Play">▶</button>
       </div>
     </div>
 
-    <button class="upload rise d3" id="upload"><span>آپلود فایل</span><span>از طریق بات ↗</span></button>
+    <button class="upload rise d3" id="upload"><span>Upload a file</span><span>via the bot ↗</span></button>
 
     <div class="stats rise d4">
-      <div class="stat"><b id="stFiles">—</b><span>فایل نزد Echo</span></div>
-      <div class="stat"><b id="stSize">—</b><span>حجم کل</span></div>
-      <div class="stat"><b class="live">زنده</b><span>وضعیت بات</span></div>
+      <div class="stat"><b id="stFiles">—</b><span>files with Echo</span></div>
+      <div class="stat"><b id="stSize">—</b><span>total size</span></div>
+      <div class="stat"><b class="live">Live</b><span>bot status</span></div>
     </div>
     <p class="note rise d5" id="lastActivity"></p>
-    <p class="note rise d5">فایل‌ها فعلاً از مسیر بات می‌رسن؛ دکمه آپلود تو رو می‌بره به گفت‌وگو با بات.
-    وقتی دسترسی Serverless تلگرام فعال بشه، آپلود مستقیم و بدون سقف حجم همین‌جا انجام می‌شه.</p>
+    <p class="note rise d5">Files currently arrive through the bot; the upload button takes you to the bot chat.
+    Once Telegram Serverless access is granted, direct upload with no size cap will happen right here.</p>
   </section>
 
-  <!-- فایل‌ها -->
+  <!-- Files -->
   <section class="tab" id="tab-files">
-    <div class="section-title">فایل‌ها</div>
-    <input class="search" id="fileSearch" placeholder="جست‌وجو در فایل‌ها…">
+    <div class="section-title">Files</div>
+    <input class="search" id="fileSearch" placeholder="Search files…">
     <div class="chips" id="fileChips">
-      <button class="chip on" data-cat="all">همه</button>
-      <button class="chip" data-cat="documents">اسناد</button>
-      <button class="chip" data-cat="photos">عکس</button>
-      <button class="chip" data-cat="videos">ویدیو</button>
-      <button class="chip" data-cat="voice">صدا</button>
-      <button class="chip" data-cat="other">سایر</button>
+      <button class="chip on" data-cat="all">All</button>
+      <button class="chip" data-cat="documents">Documents</button>
+      <button class="chip" data-cat="photos">Photos</button>
+      <button class="chip" data-cat="videos">Videos</button>
+      <button class="chip" data-cat="voice">Voice</button>
+      <button class="chip" data-cat="other">Other</button>
     </div>
     <div id="fileList" style="margin-top:16px"></div>
   </section>
 
-  <!-- موسیقی -->
+  <!-- Music -->
   <section class="tab" id="tab-music">
-    <div class="section-title">موسیقی من</div>
-    <input class="search" id="musicSearch" placeholder="جست‌وجو: آهنگ، خواننده، کانال…">
+    <div class="section-title">My music</div>
+    <input class="search" id="musicSearch" placeholder="Search title, artist, channel…">
     <div id="musicList" style="margin-top:16px"></div>
   </section>
 
-  <!-- تنظیمات -->
+  <!-- Settings -->
   <section class="tab" id="tab-settings">
-    <div class="section-title">تنظیمات</div>
+    <div class="section-title">Settings</div>
     <div class="cat-grid" id="catGrid"></div>
     <p class="note" id="genNote"></p>
-    <p class="note">Echo Files نسخه ۲ — بات فایل‌رسان شخصی با مینی‌اپ تلگرام.
-    آپلود از مسیر بات انجام می‌شه و آمار این صفحه خودکار به‌روز می‌شه.</p>
+    <p class="note">Echo Files v2 — a personal file-relay bot with a Telegram Mini App.
+    Uploads go through the bot and the stats on this page update automatically.</p>
   </section>
 </div>
 
 <nav><div class="inner">
-  <button class="on" data-tab="home"><span class="n-ico">🏠</span>خانه</button>
-  <button data-tab="files"><span class="n-ico">📁</span>فایل‌ها</button>
-  <button data-tab="music"><span class="n-ico">🎵</span>موسیقی</button>
-  <button data-tab="settings"><span class="n-ico">⚙️</span>تنظیمات</button>
+  <button class="on" data-tab="home"><span class="n-ico">🏠</span>Home</button>
+  <button data-tab="files"><span class="n-ico">📁</span>Files</button>
+  <button data-tab="music"><span class="n-ico">🎵</span>Music</button>
+  <button data-tab="settings"><span class="n-ico">⚙️</span>Settings</button>
 </div></nav>
 
 <script>
   const tg = window.Telegram && window.Telegram.WebApp;
   const $ = id => document.getElementById(id);
-  const faNum = n => Number(n).toLocaleString('fa-IR');
-  const faSize = n => n >= 1e6 ? (n/1e6).toFixed(1).replace('.', '٫') + ' مگابایت'
-                    : n >= 1e3 ? Math.round(n/1e3) + ' کیلوبایت' : n + ' بایت';
-  const faDate = ts => ts ? new Date(ts*1000).toLocaleDateString('fa-IR') : '—';
+  const faNum = n => Number(n).toLocaleString('en-US');
+  const faSize = n => n >= 1e6 ? (n/1e6).toFixed(1) + ' MB'
+                    : n >= 1e3 ? Math.round(n/1e3) + ' KB' : n + ' B';
+  const faDate = ts => ts ? new Date(ts*1000).toLocaleDateString('en-GB') : '—';
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c =>
     ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-  // تم: پیش‌فرض از تلگرام، قابل تعویض دستی
+  // Theme: Telegram default, manual toggle
   function setTheme(dark){
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-    $('themeBtn').textContent = dark ? '☀️ روشن' : '🌙 تیره';
+    $('themeBtn').textContent = dark ? '☀️ Light' : '🌙 Dark';
   }
   let dark = tg && tg.colorScheme ? tg.colorScheme === 'dark'
            : matchMedia('(prefers-color-scheme: dark)').matches;
@@ -201,10 +201,10 @@
   if (tg) {
     tg.ready(); tg.expand();
     const u = tg.initDataUnsafe && tg.initDataUnsafe.user;
-    if (u && u.first_name) $('greet').innerHTML = 'سلام،<br>' + esc(u.first_name) + '.';
+    if (u && u.first_name) $('greet').innerHTML = 'Hello,<br>' + esc(u.first_name) + '.';
   }
 
-  // موج صدا + پخش نمایشی
+  // Waveform + visual playback
   const wave = $('wave'), bars = [];
   for (let i = 0; i < 42; i++) {
     const s = document.createElement('span');
@@ -233,7 +233,7 @@
   $('vinyl').classList.add('paused');
   renderProgress();
 
-  // تب‌ها
+  // Tabs
   document.querySelectorAll('nav button').forEach(btn => btn.onclick = () => {
     document.querySelectorAll('nav button').forEach(b => b.classList.remove('on'));
     btn.classList.add('on');
@@ -247,8 +247,8 @@
     else location.href = 'https://t.me/echo_files_bot';
   };
 
-  const CAT_FA = {music:'موسیقی', documents:'سند', photos:'عکس', videos:'ویدیو',
-                  voice:'صدا', stickers:'استیکر', other:'سایر'};
+  const CAT_FA = {music:'Music', documents:'Document', photos:'Photo', videos:'Video',
+                  voice:'Voice', stickers:'Sticker', other:'Other'};
   const CAT_ICO = {music:'🎵', documents:'📄', photos:'🖼️', videos:'🎬',
                    voice:'🎙️', stickers:'😀', other:'📦'};
   let DATA = null, fileCat = 'all';
@@ -260,10 +260,10 @@
       (!q || (CAT_FA[f.category] || '').includes(q) || faDate(f.date).includes(q)));
     $('fileList').innerHTML = rows.length ? rows.slice().reverse().map(f => `
       <div class="row"><div class="ico">${CAT_ICO[f.category] || '📦'}</div>
-        <div class="main"><div class="t">${CAT_FA[f.category] || 'فایل'}</div>
+        <div class="main"><div class="t">${CAT_FA[f.category] || 'File'}</div>
         <div class="s">${faDate(f.date)}</div></div>
         <div class="sz">${faSize(f.size)}</div></div>`).join('')
-      : '<div class="empty">فایلی اینجا نیست.<br>از بات یه فایل بفرست 📤</div>';
+      : '<div class="empty">No files here yet.<br>Send one through the bot 📤</div>';
   }
   function renderMusic(){
     const q = $('musicSearch').value.trim().toLowerCase();
@@ -271,10 +271,10 @@
       !q || [m.title, m.performer, m.channel].some(x => (x || '').toLowerCase().includes(q)));
     $('musicList').innerHTML = rows.length ? rows.slice().reverse().map(m => `
       <div class="row"><div class="ico">🎵</div>
-        <div class="main"><div class="t" dir="auto">${esc(m.title || 'بدون عنوان')}</div>
+        <div class="main"><div class="t" dir="auto">${esc(m.title || 'Untitled')}</div>
         <div class="s" dir="auto">${esc([m.performer, m.channel].filter(Boolean).join(' — '))} · ${faDate(m.date)}</div></div>
         <div class="sz">${faSize(m.size)}</div></div>`).join('')
-      : '<div class="empty">آهنگی پیدا نشد.<br>از کانال‌هات فوروارد کن 🎵</div>';
+      : '<div class="empty">No tracks found.<br>Forward some from your channels 🎵</div>';
   }
   $('fileSearch').oninput = renderFiles;
   $('musicSearch').oninput = renderMusic;
@@ -289,7 +289,7 @@
     $('stFiles').textContent = faNum(d.stats.total_files);
     $('stSize').textContent = faSize(d.stats.total_size);
     if (d.stats.last_activity)
-      $('lastActivity').textContent = 'آخرین فعالیت: ' + faDate(d.stats.last_activity);
+      $('lastActivity').textContent = 'Last activity: ' + faDate(d.stats.last_activity);
     const last = d.music[d.music.length - 1];
     if (last) {
       $('nowTitle').textContent = last.title || 'Your latest track';
@@ -298,9 +298,9 @@
     }
     $('catGrid').innerHTML = Object.entries(d.stats.by_category).map(([c, n]) => `
       <div class="cat-card"><b>${faNum(n)}</b><span>${CAT_ICO[c] || '📦'} ${CAT_FA[c] || c}</span></div>`).join('')
-      || '<div class="empty">هنوز آماری نیست.</div>';
+      || '<div class="empty">No stats yet.</div>';
     if (d.generated_at)
-      $('genNote').textContent = 'آمار آخرین بار ' + faDate(d.generated_at) + ' به‌روز شده.';
+      $('genNote').textContent = 'Stats last updated ' + faDate(d.generated_at) + '.';
     renderFiles(); renderMusic();
   }).catch(() => { renderFiles(); renderMusic(); });
 </script>
